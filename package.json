@@ -1,0 +1,28 @@
+{
+  "name": "ledgerflow",
+  "version": "1.0.0",
+  "description": "Secure banking transaction engine with authentication, ledger-based transactions, and scalable backend architecture",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "npx nodemon server.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "fintech",
+    "banking",
+    "transactions",
+    "ledger",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Omkar Zunje",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.1"
+  }
+}
